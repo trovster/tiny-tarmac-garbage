@@ -152,7 +152,7 @@ mark { background: var(--yellow); color: var(--ink); padding: 0 .4em; }
   .level { grid-template-columns: 1fr auto; font-size: clamp(11px, calc((100dvh - 325px) / 21.5), 16px); align-items: center; } /* all five fit under the logo */
   .level .stars, .level .lock { grid-area: 1 / 2 / 3 / 3; }
   .time { left: calc(var(--gap) + var(--l)); translate: 0; top: calc(var(--gap) + var(--t) + clamp(40px, 8.4vmin, 74px)); }
-  .dawn { left: auto; right: calc(var(--gap) + var(--r)); top: calc(var(--gap) * 3 + var(--t) + clamp(96px, 16vmin, 128px)); }
+  .dawn { top: calc(var(--gap) * 3 + var(--t) + clamp(72px, 14vmin, 108px)); }
   .toast { top: calc(var(--gap) * 4 + var(--t) + clamp(128px, 21vmin, 172px)); }
 }
 @media (max-aspect-ratio: 1/1) and (max-height: 760px) { .levels { gap: 5px; } .level { padding-block: .4em .55em; } }
