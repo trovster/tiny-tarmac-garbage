@@ -8,7 +8,7 @@
 <br>
 [Find out more](https://games.trovster.com/tiny-tarmac/garbage/)
 
-The truck from [Tiny Tarmac](https://github.com/trovster/tiny-tarmac) is on the bins. It is still dark, the whole street is asleep, and it would like to stay that way.
+The truck from [Tiny Tarmac](https://games.trovster.com/tiny-tarmac/) is on the bins. It is still dark, the whole street is asleep, and it would like to stay that way.
 
 Follow the arrow: white means something to pick up, yellow means somewhere to take it. Stop in the yellow ring. There are three kinds of job.
 
