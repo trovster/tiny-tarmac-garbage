@@ -6,7 +6,7 @@
 
 [![Play Tiny Tarmac: Garbage Collection](play-the-game.svg)](https://tiny-tarmac-garbage.games.trovster.com)
 <br>
-[Find out more](https://games.trovster.com/tiny-tarmac-garbage/)
+[Find out more](https://games.trovster.com/tiny-tarmac/garbage/)
 
 The truck from [Tiny Tarmac](https://github.com/trovster/tiny-tarmac) is on the bins. It is still dark, the whole street is asleep, and it would like to stay that way.
 
