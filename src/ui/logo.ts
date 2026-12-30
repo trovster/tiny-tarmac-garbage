@@ -22,17 +22,19 @@ const truck = (load: string) => `
   </g>`
 /** The app icons: the loaded truck, about 256 × 196, from y = -20: the truck is where Tiny Tarmac's icon has it. */
 export const ICON = truck(PILE)
-/** The title lockup: road-sign slabs and the truck. All but its load and the tagline is where Tiny Tarmac's logo has it. */
-export const LOGO = `<svg class="logo-art" viewBox="0 -20 1000 540" role="img" aria-label="Tiny Tarmac: Garbage Collection">
-  <g transform="rotate(-3 500 250)">
-    <g fill="#fff" stroke="#fff" stroke-width="34" stroke-linejoin="round"><path d="M78 66h432l-22 146H56zM52 200h922l-34 224H18z"/><g transform="translate(560 27)"><path d="M2 40 30-12h70l54 50 50-2 46 66v60H4z"/></g></g>
+/** The title lockup: road-sign slabs, the truck, and a plate for the game's name, in the yellow of TINY. All but the truck's load and the words is the same on every Odd Job. */
+export const LOGO = `<svg class="logo-art" viewBox="0 -20 1000 620" role="img" aria-label="Tiny Tarmac: Garbage Collection">
+  <g transform="rotate(-3 500 300)">
+    <g fill="#fff" stroke="#fff" stroke-width="34" stroke-linejoin="round"><path d="M78 66h432l-22 146H56zM52 200h922l-34 224H18z"/><g transform="translate(560 27)"><path d="M2 40 30-12h70l54 50 50-2 46 66v60H4z"/></g><path d="M104 414h800l-14 102H90z"/></g>
     <path fill="#26272d" d="M78 66h432l-22 146H56zM52 200h922l-34 224H18z"/>
     <path fill="#34353d" d="M66 372h880l-8 52H18l4-24z"/>
-    <g fill="#f3ead6"><path d="M66 392h70l-2 12H64zM186 392h70l-2 12h-70zM306 392h70l-2 12h-70zM426 392h70l-2 12h-70zM546 392h70l-2 12h-70zM666 392h70l-2 12h-70zM786 392h70l-2 12h-70z"/></g>
+    <g fill="#f3ead6"><path d="M66 387h70l-2 12H64zM186 387h70l-2 12h-70zM306 387h70l-2 12h-70zM426 387h70l-2 12h-70zM546 387h70l-2 12h-70zM666 387h70l-2 12h-70zM786 387h70l-2 12h-70z"/></g>
     <g ${FONT}>
       <text x="92" y="190" font-size="156" fill="#ffbe3d" textLength="372" lengthAdjust="spacingAndGlyphs">TINY</text>
       <text x="58" y="364" font-size="216" fill="#fff" textLength="872" lengthAdjust="spacingAndGlyphs">TARMAC</text>
     </g>
     <g transform="translate(562 26)">${truck(PILE)}</g>
-    <text x="500" y="488" text-anchor="middle" ${FONT} font-size="38" fill="#fff" stroke="#26272d" stroke-width="14" stroke-linejoin="round" paint-order="stroke">It all has to go somewhere.</text>
+    <path fill="#ffbe3d" stroke="#26272d" stroke-width="10" stroke-linejoin="round" d="M104 416h800l-14 100H90z"/>
+    <text x="494" y="497" text-anchor="middle" ${FONT} font-size="88" fill="#26272d" textLength="716" lengthAdjust="spacingAndGlyphs">GARBAGE COLLECTION</text>
+    <text x="494" y="578" text-anchor="middle" ${FONT} font-size="44" fill="#fff6e4" stroke="#26272d" stroke-width="14" stroke-linejoin="round" paint-order="stroke">It all has to go somewhere.</text>
   </g></svg>`
